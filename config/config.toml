@@ -1,0 +1,20 @@
+[main]
+name = "Franklin"
+lang = "en"
+whitelist = ["Linksys35630", "Linksys35630_5GHz"]
+
+[main.plugins.grid]
+enabled = true
+report = false
+
+[main.personality]
+deauth = false
+associate = false
+
+[ui]
+fps = 0
+[ui.display]
+enabled = true
+type = "waveshare2in9_v2"
+color = "black"
+rotation = 0

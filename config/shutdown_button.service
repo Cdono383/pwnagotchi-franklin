@@ -1,0 +1,12 @@
+[Unit]
+Description=GPIO Shutdown Button
+After=network.target
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/python3 /usr/local/bin/shutdown_button.py
+Restart=on-failure
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target
