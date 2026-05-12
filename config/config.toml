@@ -1,7 +1,7 @@
 [main]
 name = "Franklin"
 lang = "en"
-whitelist = ["Linksys35630", "Linksys35630_5GHz"]
+whitelist = ["Your_home_network", "Your_home_network_5GHz"]
 
 [main.plugins.grid]
 enabled = true
