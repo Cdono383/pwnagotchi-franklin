@@ -1,0 +1,14 @@
+[Unit]
+Description=Final USB Sync on Shutdown
+DefaultDependencies=no
+Before=shutdown.target halt.target poweroff.target
+Requires=mount.target
+After=mount.target
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/bin/usb_sync.sh
+TimeoutStartSec=30
+
+[Install]
+WantedBy=shutdown.target halt.target poweroff.target
